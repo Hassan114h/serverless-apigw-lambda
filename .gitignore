@@ -1,0 +1,25 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+crash.log
+
+# Credentials
+.env
+.env.*
+.aws/
+*.pem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Generated files
+*.zip
+.DS_Store
+
+# LocalStack
+volume/
