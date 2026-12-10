@@ -1,7 +1,6 @@
 resource "aws_apigatewayv2_api" "api" {
   name          = "api-http"
   protocol_type = "HTTP"
-  target        = var.lambda_ddb_function_arn
   route_key     = "POST /insertDB"
 }
 
