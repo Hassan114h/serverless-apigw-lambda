@@ -13,6 +13,8 @@ provider "aws" {
     dynamodb     = "http://localhost:4566"
     iam          = "http://localhost:4566"
     eventbridge  = "http://localhost:4566"
+    cloudwatch   = "http://localhost:4566"
+    
   }
 }
 # terraform {

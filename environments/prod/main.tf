@@ -14,7 +14,6 @@ module "lambda" {
 module "apigw" {
   source = "../../modules/apigw"
   lambda_ddb_function_name = module.lambda.lambda_ddb_function_name
-  lambda_ddb_function_arn = module.lambda.lambda_ddb_function_arn
 }
 
 module "eventbridge" {
@@ -26,3 +25,10 @@ module "eventbridge" {
 module "ddb_s3" {
   source = "../../modules/ddb_s3"
 }
+
+module "cloudwatch" {
+  source = "../../modules/cloudwatch"
+  lambda_ddb_function_name = module.lambda.lambda_ddb_function_name
+  lambda_s3_function_name = module.lambda.lambda_s3_function_name
+}
+ 
