@@ -44,5 +44,43 @@ serverless-apigw-lambda/
         └── lambda_s3.py
 
 ```
+## End-to-End Testing and Validation
 
+The serverless architecture was tested by submitting customer data
+through API Gateway and verifying that the data was successfully
+stored in DynamoDB and asynchronously processed into Amazon S3.
 
+### 1. Successful API Request
+
+A POST request was submitted to API Gateway, returning an
+HTTP 201 Created response.
+
+![alt text](image-3.png)
+
+### 2. Customer Data Stored in DynamoDB
+
+The customer information was successfully validated and persisted
+in the DynamoDB Order_Table.
+
+![alt text](image-4.png)
+
+### 3. Event-Driven Processing and S3 Storage
+
+EventBridge triggered the second Lambda function, which processed
+the customer event and stored it as a JSON object in Amazon S3.
+
+![alt text](image-5.png)
+
+## Future Improvements
+
+Although the application is functional, several improvements
+have been identified to enhance its reliability, scalability
+and security. 
+
+- **Amazon SQS:** Introduce an SQS queue between EventBridge and
+  the second Lambda function to buffer events.
+
+- **Enhanced Input Validation:** Improve Lambda validation.
+
+- **API Security:** Implement authentication and authorisation
+  to prevent unauthorised access to the API.
