@@ -21,7 +21,6 @@ develop and test infrastructure locally before deploying to AWS.
 8. The second Lambda function stores the event as a JSON object in S3.
 9. CloudWatch provides logging and monitoring for both Lambda functions.
     
-```
 ## Repository Structure
 
 ```text
