@@ -10,12 +10,12 @@ resource "aws_lambda_function" "lambda_ddb_function" {
   function_name = "lambda_ddb_function"
   role          = var.lambda_ddb_execution_arn
   handler       = "lambda_ddb.lambda_handler"
-  # code_sha256   = data.archive_file.lambda_ddb.output_base64sha256
+  code_sha256   = data.archive_file.lambda_ddb.output_base64sha256
 
   runtime = "python3.13"
 
   tags = {
-    Environment = "Dev"
+    Environment = var.environment
   }
 }
 
@@ -31,11 +31,11 @@ resource "aws_lambda_function" "lambda_s3_function" {
   function_name = "lambda_s3_function"
   role          = var.lambda_s3_execution_arn
   handler       = "lambda_s3.lambda_handler"
-  # code_sha256   = data.archive_file.lambda2_s3.output_base64sha256
+  code_sha256   = data.archive_file.lambda2_s3.output_base64sha256
 
   runtime = "python3.13"
 
   tags = {
-    Environment = "Dev"
+    Environment = var.environment
   }
 }

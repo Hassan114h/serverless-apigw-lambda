@@ -8,3 +8,7 @@ variable "lambda_s3_execution_arn" {
     type        = string
 }
 
+variable "environment" {
+  description = "The environment in which resources are deployed"
+  type        = string
+}

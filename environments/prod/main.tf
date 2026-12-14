@@ -9,6 +9,7 @@ module "lambda" {
   source = "../../modules/lambda"
   lambda_ddb_execution_arn = module.iam.lambda_ddb_execution_arn
   lambda_s3_execution_arn = module.iam.lambda_s3_execution_arn
+  environment = "Prod"
 }
 
 module "apigw" {
