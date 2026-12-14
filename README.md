@@ -55,21 +55,21 @@ stored in DynamoDB and asynchronously processed into Amazon S3.
 A POST request was submitted to API Gateway, returning an
 HTTP 201 Created response.
 
-![alt text](image-3.png)
+<img width="494" height="200" alt="image" src="https://github.com/user-attachments/assets/56d07681-1bae-4a27-9832-a3554107502b" />
 
 ### 2. Customer Data Stored in DynamoDB
 
 The customer information was successfully validated and persisted
 in the DynamoDB Order_Table.
 
-![alt text](image-4.png)
+<img width="1301" height="262" alt="image" src="https://github.com/user-attachments/assets/8e0b0858-f8d9-42e3-84b3-fe042148355d" />
 
 ### 3. Event-Driven Processing and S3 Storage
 
 EventBridge triggered the second Lambda function, which processed
 the customer event and stored it as a JSON object in Amazon S3.
 
-![alt text](image-5.png)
+<img width="1628" height="415" alt="image" src="https://github.com/user-attachments/assets/869da3b6-007c-4248-aa6c-31de2cdbb39b" />
 
 ## Future Improvements
 
