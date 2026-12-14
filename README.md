@@ -9,7 +9,6 @@ The infrastructure is provisioned using reusable Terraform modules, with
 separate development and production environments. LocalStack is used to
 develop and test infrastructure locally before deploying to AWS.
 
-```
 ## Event Flow
 
 1. A client sends a POST request to API Gateway.
